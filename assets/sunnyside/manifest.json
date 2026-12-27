@@ -480,7 +480,11 @@
     "recipe_moon_cheese_pie",
     "recipe_nectar_corn_cake",
     "recipe_moonglow_soup",
-    "recipe_vein_platter"
+    "recipe_vein_platter",
+    "forage_seed",
+    "forage",
+    "spirit_axe",
+    "spirit_pickaxe"
   ],
   "items2Cols": 8
 }
