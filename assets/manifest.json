@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "tileSize": 32,
+  "outlineColor": "#3b2a26",
+  "palette": {
+    "outline": "#3b2a26",
+    "outline_deep": "#281e24",
+    "outline_soft": "#543c35",
+    "shadow_tint": "#2e242c",
+    "soil_trench": "#3f2b20",
+    "soil_wet_dk": "#4d3528",
+    "soil_wet": "#5f4130",
+    "soil_wet_hi": "#78533b",
+    "soil_dk": "#6e4b3a",
+    "soil_mid": "#8c6145",
+    "soil_lt": "#ac7d56",
+    "soil_hi": "#c99b6d",
+    "wood_dk": "#593b2a",
+    "wood_mid": "#80553b",
+    "wood_lt": "#ab7852",
+    "wood_hi": "#cfa070",
+    "grass_dp": "#2f573d",
+    "grass_dk": "#43714a",
+    "grass_mid": "#5f9354",
+    "grass_lt": "#84b566",
+    "grass_hi": "#a9d17b",
+    "grass_tip": "#c9e69a",
+    "mist_dp": "#1c2c38",
+    "mist_dk": "#26404a",
+    "mist_mid": "#355d63",
+    "mist_lt": "#49807d",
+    "mist_hi": "#68a89a",
+    "mist_indigo": "#32415c",
+    "mist_slate": "#465a78",
+    "jade_dp": "#1f6e68",
+    "jade_dk": "#2d9686",
+    "jade_mid": "#4cc9b0",
+    "jade_hi": "#7ef0d6",
+    "jade_pale": "#c8fff0",
+    "water_dp": "#235269",
+    "water_dk": "#2f6e87",
+    "water_mid": "#4691a8",
+    "water_lt": "#6ab9c7",
+    "water_hi": "#a9e3e8",
+    "cream_dk": "#b8a282",
+    "cream_mid": "#d9c8a9",
+    "cream_lt": "#f4ead5",
+    "cream_hi": "#fffaf0",
+    "stone_dp": "#3d444d",
+    "stone_dk": "#555e69",
+    "stone_mid": "#757f87",
+    "stone_lt": "#9aa3a6",
+    "stone_hi": "#c4cbc5",
+    "roof_dp": "#243d40",
+    "roof_dk": "#325657",
+    "roof_mid": "#437570",
+    "roof_lt": "#5f9a8f",
+    "roof_hi": "#84bfb0",
+    "amber_dp": "#783c1c",
+    "amber_dk": "#a85c23",
+    "amber_mid": "#d6862b",
+    "amber_lt": "#f2b249",
+    "amber_hi": "#ffd97d",
+    "amber_pale": "#fff2bd",
+    "red_dp": "#66282d",
+    "red_dk": "#963b3a",
+    "red_mid": "#c95b4e",
+    "red_lt": "#e6856e",
+    "red_hi": "#f7b5a1",
+    "lav_dp": "#34244d",
+    "lav_dk": "#523b78",
+    "lav_mid": "#7a5ca8",
+    "lav_lt": "#a98cd6",
+    "lav_hi": "#d4c2f0",
+    "lav_pale": "#efe6fc",
+    "wool_dk": "#9cb8be",
+    "wool_mid": "#c4dcde",
+    "wool_lt": "#e1f2ef",
+    "wool_hi": "#f5fcf9",
+    "wisp_sky_dk": "#6fa8d6",
+    "wisp_sky_mid": "#98c8ed",
+    "wisp_sky_lt": "#c9e6fa",
+    "beige_dk": "#8a7058",
+    "beige_mid": "#b3997b",
+    "beige_lt": "#d9c6a3",
+    "slate_teal_dk": "#36545c",
+    "slate_teal_mid": "#527c85",
+    "slate_teal_lt": "#7aa5ad",
+    "slime_dk": "#3c5f70",
+    "slime_mid": "#598294",
+    "slime_lt": "#82acb8",
+    "lav_mute_dk": "#5c4a70",
+    "lav_mute_mid": "#856d96",
+    "lav_mute_lt": "#ad98bd",
+    "spore_lime": "#d2ed95",
+    "spore_gold": "#ffe680",
+    "skin_dk": "#bd8064",
+    "skin_mid": "#e3ae8d",
+    "skin_lt": "#f5cfa9",
+    "skin_hi": "#ffe6cc",
+    "hair_dp": "#291e20",
+    "hair_dk": "#42302e",
+    "hair_mid": "#614641",
+    "hair_hi": "#856159",
+    "metal_dk": "#3d4452",
+    "metal_mid": "#626d80",
+    "metal_lt": "#8e9bad",
+    "metal_hi": "#c6d1db"
+  },
+  "sheets": {
+    "player": {
+      "file": "sprites/player.png",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "cols": {
+        "idle": 0,
+        "walk1": 1,
+        "walk2": 2,
+        "action": 3
+      },
+      "rows": {
+        "down": 0,
+        "left": 1,
+        "right": 2,
+        "up": 3
+      }
+    },
+    "spirit_chicken": {
+      "file": "sprites/spirit_chicken.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 2,
+      "rows": 1,
+      "frames": {
+        "idle": 0,
+        "happy": 1
+      }
+    },
+    "spirit_sheep": {
+      "file": "sprites/spirit_sheep.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 2,
+      "rows": 1,
+      "frames": {
+        "idle": 0,
+        "bob": 1
+      }
+    },
+    "mist_slime": {
+      "file": "sprites/mist_slime.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 2,
+      "rows": 1,
+      "frames": {
+        "idle": 0,
+        "squish": 1
+      }
+    },
+    "spore_wisp": {
+      "file": "sprites/spore_wisp.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 2,
+      "rows": 1,
+      "frames": {
+        "float1": 0,
+        "float2": 1
+      }
+    },
+    "crops": {
+      "file": "sprites/crops.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 4,
+      "rows": {
+        "turnip": 0,
+        "dew_herb": 1,
+        "spirit_lotus": 2
+      },
+      "stages": {
+        "sprout": 0,
+        "small": 1,
+        "budding": 2,
+        "mature": 3
+      }
+    },
+    "items": {
+      "file": "sprites/items.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 5,
+      "rows": 4,
+      "items": {
+        "wood_hoe": 0,
+        "spirit_hoe": 1,
+        "wood_watering_can": 2,
+        "spirit_watering_can": 3,
+        "wood_sword": 4,
+        "spirit_sword": 5,
+        "turnip_seed": 6,
+        "herb_seed": 7,
+        "spirit_lotus_seed": 8,
+        "turnip": 9,
+        "dew_herb": 10,
+        "spirit_lotus": 11,
+        "spirit_feed": 12,
+        "spirit_egg": 13,
+        "spirit_wool": 14,
+        "spirit_ore": 15,
+        "spirit_fiber": 16,
+        "hearty_stew": 17,
+        "spirit_tea": 18,
+        "lotus_elixir": 19
+      }
+    },
+    "tiles": {
+      "file": "sprites/tiles.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 8,
+      "rows": 2,
+      "tiles": {
+        "grass_a": 0,
+        "grass_b": 1,
+        "soil_plain": 2,
+        "soil_tilled": 3,
+        "soil_watered": 4,
+        "path_stone": 5,
+        "water_a": 6,
+        "water_b": 7,
+        "woods_floor_a": 8,
+        "woods_floor_b": 9,
+        "fence_h": 10,
+        "fence_v": 11,
+        "cliff_wall": 12,
+        "bridge": 13,
+        "shrine_floor": 14,
+        "grass_flower": 15
+      }
+    },
+    "house": {
+      "file": "sprites/house.png",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "cols": 1,
+      "rows": 1
+    },
+    "tree_spirit": {
+      "file": "sprites/tree_spirit.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "cols": 1,
+      "rows": 1
+    },
+    "tree_mist": {
+      "file": "sprites/tree_mist.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "cols": 1,
+      "rows": 1
+    },
+    "rock_spirit": {
+      "file": "sprites/rock_spirit.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 1,
+      "rows": 1
+    },
+    "hearth": {
+      "file": "sprites/hearth.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 2,
+      "rows": 1,
+      "frames": {
+        "flame1": 0,
+        "flame2": 1
+      }
+    },
+    "stall": {
+      "file": "sprites/stall.png",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "cols": 1,
+      "rows": 1
+    },
+    "shipping_bin": {
+      "file": "sprites/shipping_bin.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 1,
+      "rows": 1
+    },
+    "shrine": {
+      "file": "sprites/shrine.png",
+      "frameWidth": 32,
+      "frameHeight": 48,
+      "cols": 1,
+      "rows": 1
+    },
+    "trough": {
+      "file": "sprites/trough.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "cols": 1,
+      "rows": 1
+    }
+  },
+  "tiles": {
+    "grass_a": 0,
+    "grass_b": 1,
+    "soil_plain": 2,
+    "soil_tilled": 3,
+    "soil_watered": 4,
+    "path_stone": 5,
+    "water_a": 6,
+    "water_b": 7,
+    "woods_floor_a": 8,
+    "woods_floor_b": 9,
+    "fence_h": 10,
+    "fence_v": 11,
+    "cliff_wall": 12,
+    "bridge": 13,
+    "shrine_floor": 14,
+    "grass_flower": 15
+  },
+  "items": {
+    "wood_hoe": 0,
+    "spirit_hoe": 1,
+    "wood_watering_can": 2,
+    "spirit_watering_can": 3,
+    "wood_sword": 4,
+    "spirit_sword": 5,
+    "turnip_seed": 6,
+    "herb_seed": 7,
+    "spirit_lotus_seed": 8,
+    "turnip": 9,
+    "dew_herb": 10,
+    "spirit_lotus": 11,
+    "spirit_feed": 12,
+    "spirit_egg": 13,
+    "spirit_wool": 14,
+    "spirit_ore": 15,
+    "spirit_fiber": 16,
+    "hearty_stew": 17,
+    "spirit_tea": 18,
+    "lotus_elixir": 19
+  },
+  "crops": {
+    "sheet": "crops",
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "cols": 4,
+    "rows": {
+      "turnip": 0,
+      "dew_herb": 1,
+      "spirit_lotus": 2
+    },
+    "stages": {
+      "sprout": 0,
+      "small": 1,
+      "budding": 2,
+      "mature": 3
+    }
+  },
+  "entities": {
+    "player": {
+      "sheet": "player",
+      "rows": {
+        "down": 0,
+        "left": 1,
+        "right": 2,
+        "up": 3
+      },
+      "cols": {
+        "idle": 0,
+        "walk1": 1,
+        "walk2": 2,
+        "action": 3
+      }
+    },
+    "spirit_chicken": {
+      "sheet": "spirit_chicken",
+      "frames": [
+        0,
+        1
+      ]
+    },
+    "spirit_sheep": {
+      "sheet": "spirit_sheep",
+      "frames": [
+        0,
+        1
+      ]
+    },
+    "mist_slime": {
+      "sheet": "mist_slime",
+      "frames": [
+        0,
+        1
+      ]
+    },
+    "spore_wisp": {
+      "sheet": "spore_wisp",
+      "frames": [
+        0,
+        1
+      ]
+    }
+  }
+}

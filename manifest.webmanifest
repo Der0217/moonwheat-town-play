@@ -1,0 +1,19 @@
+{
+  "name": "月穗鎮",
+  "short_name": "月穗鎮",
+  "description": "結合農耕、牧場、料理、釣魚、職業轉職與地城冒險的像素生活 RPG。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1d2421",
+  "theme_color": "#1e2a4a",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
