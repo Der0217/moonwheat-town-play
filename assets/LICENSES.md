@@ -7,7 +7,7 @@
   - Terrain tiles, buildings, stalls, props, indoor furniture (`world/`)
   - Human layered character sprites & 6 hairstyles (`char/`)
   - Goblin & Skeleton enemy sprites (`enemies/`)
-  - Farm animals: chicken, cow, pig, sheep, duck (`animals/`)
+  - Farm animals: chicken, cow, pig, sheep, duck (`animals/`); `duck_land.png` is our edit of the duck (ripple removed, feet added)
   - Crops (8 species, 6 stages) & UI icons (`world/crops.png`, `ui/`)
   - Animated trees, windmill, mushrooms, fire & glint VFX (`deco/`)
 
