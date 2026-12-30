@@ -484,7 +484,22 @@
     "forage_seed",
     "forage",
     "spirit_axe",
-    "spirit_pickaxe"
+    "spirit_pickaxe",
+    "turnip_starch",
+    "carrot_paste",
+    "dried_cabbage",
+    "pumpkin_flakes",
+    "lotus_petals",
+    "pickled_turnip",
+    "moss_felt",
+    "lotus_kimchi",
+    "moonglow_wine",
+    "dewdrop_liqueur",
+    "sunstripe_brandy",
+    "moon_cheese_tart",
+    "lotus_dew_tea",
+    "nectar_elixir",
+    "golden_artisan_feast"
   ],
   "items2Cols": 8
 }
