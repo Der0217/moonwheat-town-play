@@ -1,7 +1,7 @@
 // Minimal safe PWA service worker:
 // Network-first so updated HTML, JS, and PNG sprites on Netlify always arrive immediately,
 // falling back to cache when offline.
-const CACHE_NAME = 'moonwheat-v0.2.1';
+const CACHE_NAME = 'moonwheat-v0.4.1';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -27,7 +27,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: 'no-cache' })
       .then((res) => {
         if (res && res.ok) {
           const copy = res.clone();
